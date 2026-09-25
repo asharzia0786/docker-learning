@@ -1,3 +1,4 @@
+.
 # Docker Day 1 — Fundamentals & Container Lifecycle
 
 ## Day 1 Goal
